@@ -21,6 +21,7 @@ jobs:
           set -e
           mkdir -p _site/debs
           cp Release index.html CydiaIcon.png _site/
+          if [ -d nano7 ]; then cp -R nano7 _site/; fi
           if ! ls debs/*.deb >/dev/null 2>&1; then
             echo "ERROR: no .deb files found in the debs folder"
             exit 1
