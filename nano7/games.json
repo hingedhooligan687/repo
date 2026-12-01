@@ -1,6 +1,20 @@
 {
   "games": [
     {
+      "package": "com.example.nano7game.pool",
+      "name": "Pool",
+      "bundle": "Pool.bundle",
+      "version": "1.0.0",
+      "developer": "HingedHooligan",
+      "category": "Games",
+      "size": "139 KB",
+      "description": "8-ball pool against the computer, on felt in your nano wallpaper's colours. Touch the felt to aim, pull down the gauge on the right rail to shoot. An aiming guide shows where the cue ball meets the first ball and where both head afterwards. Choose an Easy, Medium or Hard opponent in the pause menu. Your game is saved when you leave.",
+      "icon": "https://hingedhooligan687.github.io/repo/nano7/icons/pool.png",
+      "screenshots": [],
+      "deb": "debs/com.example.nano7game.pool_1.0.0_iphoneos-arm.deb",
+      "sha256": "46e1331b7b8294462c8a3ba6410ac22b3a08954ebb2f03aa531034db5b04aae7"
+    },
+    {
       "package": "com.example.nano7game.test",
       "name": "Test Game",
       "bundle": "TestGame.bundle",
