@@ -1,0 +1,31 @@
+Package: com.example.nano7
+Name: Nano7
+Depends: mobilesubstrate, preferenceloader
+Description: Round iPod nano 7th generation icons (home screen, folders, Newsstand, dock, Settings), round lock screen slider and passcode boxes, nano clock faces and wallpapers, iPod Mode, and the iOS 5 status bar (via FiveStatus) in Settings, Mail and Messages.
+Maintainer: you
+Author: you
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 2.9.0
+Installed-Size: 2252
+Filename: debs/com.example.nano7_2.9.0_iphoneos-arm.deb
+Size: 1497660
+MD5sum: 54ec7b5a0a53416e5ebbbb65b01aacc8
+SHA1: e1529ff590da44d28bf6f53b13768bd3271e466c
+SHA256: 3f0f5e38af58456ee39386ed4bf21310d441be9b88a2a83d7339cc955bf3db22
+
+Package: com.example.nano7game.test
+Name: Nano7 Game: Test Game
+Description: A test add-on game for Nano7's iPod Mode. It just says "Test".
+Maintainer: HingedHooligan
+Author: HingedHooligan
+Section: Nano7 Games
+Depends: com.example.nano7 (>= 2.9.0)
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 132
+Filename: debs/com.example.nano7game.test_1.0.0_iphoneos-arm.deb
+Size: 74746
+MD5sum: 55db874601675e6ae385b719fed1614d
+SHA1: 277d2075e0f11ea6a6a6e849b333932ba95e3ebf
+SHA256: 41af780f970e1e55416dc23d798b51cb54af9f569a82be7e3f113fe06218841b

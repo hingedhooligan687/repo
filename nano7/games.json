@@ -1,0 +1,16 @@
+{
+  "games": [
+    {
+      "package": "com.example.nano7game.test",
+      "name": "Test Game",
+      "bundle": "TestGame.bundle",
+      "version": "1.0.0",
+      "developer": "HingedHooligan",
+      "category": "Games",
+      "size": "70 KB",
+      "description": "A test game for Nano7's iPod Mode. It opens on the felt and says \"Test\", to check that add-on games install, open and delete properly.",
+      "icon": "https://hingedhooligan687.github.io/repo/nano7/icons/test.png",
+      "screenshots": []
+    }
+  ]
+}
