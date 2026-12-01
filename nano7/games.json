@@ -1,0 +1,18 @@
+{
+  "games": [
+    {
+      "package": "com.example.nano7game.test",
+      "name": "Test Game",
+      "bundle": "TestGame.bundle",
+      "version": "1.0.0",
+      "developer": "HingedHooligan",
+      "category": "Games",
+      "size": "70 KB",
+      "description": "A test game for Nano7's iPod Mode. It opens on the felt and says \"Test\", to check that add-on games install, open and delete properly.",
+      "icon": "https://hingedhooligan687.github.io/repo/nano7/icons/test.png",
+      "screenshots": [],
+      "deb": "debs/com.example.nano7game.test_1.0.0_iphoneos-arm.deb",
+      "sha256": "41af780f970e1e55416dc23d798b51cb54af9f569a82be7e3f113fe06218841b"
+    }
+  ]
+}
